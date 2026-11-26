@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Hanif Food & Caterers | Wedding Catering in Karachi",
+      "hasCanvas": false,
+      "bodyTextLen": 6269,
+      "bodyTextHash": "a2d6bec077ce02fc9c46837f3cc164d348e1962f20f2c3dce93411d9c5ffa964",
+      "bodyTextPrefix": "H Hanif Food & CATERERS Home Menu Packages Our Legacy Coverage C",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Hanif Food & Caterers | Wedding Catering in Karachi",
+      "hasCanvas": false,
+      "bodyTextLen": 6190,
+      "bodyTextHash": "1dff7d58fe2f197021c48b786fad97689d3005253d9a8942a6b719e3738a4332",
+      "bodyTextPrefix": "H Hanif Food & CATERERS Quote Trusted by 5,000+ families in Kara",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
